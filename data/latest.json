@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-29T14:19:15+00:00",
+  "generated_at": "2026-11-30T16:59:28+00:00",
   "values": {
     "price": {
-      "value": 59332.598363,
-      "as_of": "2026-11-28",
+      "value": 59675.079378,
+      "as_of": "2026-11-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), дневное закрытие UTC"
     },
     "realized_price": {
-      "value": 52973.66013,
-      "as_of": "2026-11-28",
+      "value": 52965.308738,
+      "as_of": "2026-11-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), цена / MVRV"
     },
     "mvrv": {
-      "value": 1.12004,
-      "as_of": "2026-11-28",
+      "value": 1.126682,
+      "as_of": "2026-11-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur)"
     },
     "ma200d": {
-      "value": 71696.785045,
-      "as_of": "2026-11-28",
+      "value": 71598.700887,
+      "as_of": "2026-11-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 200 дневных закрытий"
     },
     "ma200w": {
-      "value": 68301.417689,
-      "as_of": "2026-11-28",
+      "value": 68327.060605,
+      "as_of": "2026-11-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 1400 дневных закрытий"
     },
     "ath": {
@@ -32,8 +32,8 @@
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), максимальное дневное закрытие"
     },
     "fear_greed": {
-      "value": 11.0,
-      "as_of": "2026-11-29",
+      "value": 19.0,
+      "as_of": "2026-11-30",
       "source": "alternative.me Crypto Fear & Greed"
     },
     "us10y": {
@@ -47,13 +47,13 @@
       "source": "FRED DFII10"
     },
     "dxy": {
-      "value": 104.035,
-      "as_of": "2026-11-27",
+      "value": 104.556,
+      "as_of": "2026-11-30",
       "source": "Yahoo Finance DX-Y.NYB"
     },
     "funding_pct": {
-      "value": 0.00299,
-      "as_of": "2026-11-29",
+      "value": 0.002919,
+      "as_of": "2026-11-30",
       "source": "OKX BTC-USDT-SWAP, ставка за 8 ч"
     }
   },
