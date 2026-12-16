@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:16:57+00:00",
+  "generated_at": "2026-12-16T16:01:20+00:00",
   "values": {
     "price": {
       "value": 44323.170548,
@@ -7,12 +7,12 @@
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), дневное закрытие UTC"
     },
     "realized_price": {
-      "value": null,
+      "value": 50675.432544,
       "as_of": "2026-12-15",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), цена / MVRV"
     },
     "mvrv": {
-      "value": null,
+      "value": 0.874648,
       "as_of": "2026-12-15",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur)"
     },
@@ -47,12 +47,12 @@
       "source": "FRED DFII10"
     },
     "dxy": {
-      "value": 105.805,
+      "value": 106.413,
       "as_of": "2026-12-16",
       "source": "Yahoo Finance DX-Y.NYB"
     },
     "funding_pct": {
-      "value": 0.004119,
+      "value": 0.006189,
       "as_of": "2026-12-16",
       "source": "OKX BTC-USDT-SWAP, ставка за 8 ч"
     }
