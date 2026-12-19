@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T11:24:19+00:00",
+  "generated_at": "2026-12-19T10:49:52+00:00",
   "values": {
     "price": {
-      "value": 44877.313568,
-      "as_of": "2026-12-17",
+      "value": 45730.253775,
+      "as_of": "2026-12-18",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), дневное закрытие UTC"
     },
     "realized_price": {
-      "value": 49794.058873,
-      "as_of": "2026-12-17",
+      "value": 49773.873453,
+      "as_of": "2026-12-18",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), цена / MVRV"
     },
     "mvrv": {
-      "value": 0.901258,
-      "as_of": "2026-12-17",
+      "value": 0.91876,
+      "as_of": "2026-12-18",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur)"
     },
     "ma200d": {
-      "value": 69116.306945,
-      "as_of": "2026-12-17",
+      "value": 68988.314557,
+      "as_of": "2026-12-18",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 200 дневных закрытий"
     },
     "ma200w": {
-      "value": 68661.216327,
-      "as_of": "2026-12-17",
+      "value": 68676.304126,
+      "as_of": "2026-12-18",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 1400 дневных закрытий"
     },
     "ath": {
@@ -32,30 +32,22 @@
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), максимальное дневное закрытие"
     },
     "fear_greed": {
-      "value": 10.0,
-      "as_of": "2026-12-18",
+      "value": 12.0,
+      "as_of": "2026-12-19",
       "source": "alternative.me Crypto Fear & Greed"
     },
-    "us10y": {
-      "value": 4.9,
-      "as_of": "2026-12-16",
-      "source": "FRED DGS10"
-    },
-    "real10y": {
-      "value": 2.81,
-      "as_of": "2026-12-16",
-      "source": "FRED DFII10"
-    },
     "dxy": {
-      "value": 106.108,
+      "value": 106.441,
       "as_of": "2026-12-18",
       "source": "Yahoo Finance DX-Y.NYB"
     },
     "funding_pct": {
-      "value": 0.003263,
-      "as_of": "2026-12-18",
+      "value": 0.01,
+      "as_of": "2026-12-19",
       "source": "OKX BTC-USDT-SWAP, ставка за 8 ч"
     }
   },
-  "errors": []
+  "errors": [
+    "fred: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2010-01-01: HTTP Error 403: Forbidden"
+  ]
 }
