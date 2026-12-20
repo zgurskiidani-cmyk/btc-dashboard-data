@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-19T10:49:52+00:00",
+  "generated_at": "2026-12-20T10:53:11+00:00",
   "values": {
     "price": {
-      "value": 45730.253775,
-      "as_of": "2026-12-18",
+      "value": 47070.074344,
+      "as_of": "2026-12-19",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), дневное закрытие UTC"
     },
     "realized_price": {
-      "value": 49773.873453,
-      "as_of": "2026-12-18",
+      "value": 49766.815876,
+      "as_of": "2026-12-19",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), цена / MVRV"
     },
     "mvrv": {
-      "value": 0.91876,
-      "as_of": "2026-12-18",
+      "value": 0.945812,
+      "as_of": "2026-12-19",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur)"
     },
     "ma200d": {
-      "value": 68988.314557,
-      "as_of": "2026-12-18",
+      "value": 68890.961466,
+      "as_of": "2026-12-19",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 200 дневных закрытий"
     },
     "ma200w": {
-      "value": 68676.304126,
-      "as_of": "2026-12-18",
+      "value": 68692.328088,
+      "as_of": "2026-12-19",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 1400 дневных закрытий"
     },
     "ath": {
@@ -32,8 +32,8 @@
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), максимальное дневное закрытие"
     },
     "fear_greed": {
-      "value": 12.0,
-      "as_of": "2026-12-19",
+      "value": 13.0,
+      "as_of": "2026-12-20",
       "source": "alternative.me Crypto Fear & Greed"
     },
     "dxy": {
@@ -42,8 +42,8 @@
       "source": "Yahoo Finance DX-Y.NYB"
     },
     "funding_pct": {
-      "value": 0.01,
-      "as_of": "2026-12-19",
+      "value": 0.000201,
+      "as_of": "2026-12-20",
       "source": "OKX BTC-USDT-SWAP, ставка за 8 ч"
     }
   },
