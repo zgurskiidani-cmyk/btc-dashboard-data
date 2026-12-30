@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T13:36:34+00:00",
+  "generated_at": "2026-12-30T12:53:47+00:00",
   "values": {
     "price": {
-      "value": 48938.598629,
-      "as_of": "2026-12-28",
+      "value": 48051.742166,
+      "as_of": "2026-12-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), дневное закрытие UTC"
     },
     "realized_price": {
-      "value": 49329.879865,
-      "as_of": "2026-12-28",
+      "value": 49303.415176,
+      "as_of": "2026-12-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), цена / MVRV"
     },
     "mvrv": {
-      "value": 0.992068,
-      "as_of": "2026-12-28",
+      "value": 0.974613,
+      "as_of": "2026-12-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur)"
     },
     "ma200d": {
-      "value": 68243.355755,
-      "as_of": "2026-12-28",
+      "value": 68166.236277,
+      "as_of": "2026-12-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 200 дневных закрытий"
     },
     "ma200w": {
-      "value": 68847.919311,
-      "as_of": "2026-12-28",
+      "value": 68865.709163,
+      "as_of": "2026-12-29",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 1400 дневных закрытий"
     },
     "ath": {
@@ -32,28 +32,28 @@
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), максимальное дневное закрытие"
     },
     "fear_greed": {
-      "value": 12.0,
-      "as_of": "2026-12-29",
+      "value": 10.0,
+      "as_of": "2026-12-30",
       "source": "alternative.me Crypto Fear & Greed"
     },
     "us10y": {
       "value": 5.04,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source": "FRED DGS10"
     },
     "real10y": {
       "value": 2.87,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source": "FRED DFII10"
     },
     "dxy": {
-      "value": 106.465,
-      "as_of": "2026-12-29",
+      "value": 106.912,
+      "as_of": "2026-12-30",
       "source": "Yahoo Finance DX-Y.NYB"
     },
     "funding_pct": {
-      "value": 0.003439,
-      "as_of": "2026-12-29",
+      "value": 0.002064,
+      "as_of": "2026-12-30",
       "source": "OKX BTC-USDT-SWAP, ставка за 8 ч"
     }
   },
