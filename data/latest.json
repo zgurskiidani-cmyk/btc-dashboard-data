@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-31T13:11:34+00:00",
+  "generated_at": "2027-01-01T13:43:03+00:00",
   "values": {
     "price": {
-      "value": 49853.648993,
-      "as_of": "2026-12-30",
+      "value": 49262.85462,
+      "as_of": "2026-12-31",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), дневное закрытие UTC"
     },
     "realized_price": {
-      "value": 49294.583147,
-      "as_of": "2026-12-30",
+      "value": 49264.106773,
+      "as_of": "2026-12-31",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), цена / MVRV"
     },
     "mvrv": {
-      "value": 1.011341,
-      "as_of": "2026-12-30",
+      "value": 0.999975,
+      "as_of": "2026-12-31",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur)"
     },
     "ma200d": {
-      "value": 68093.3868,
-      "as_of": "2026-12-30",
+      "value": 68011.62444,
+      "as_of": "2026-12-31",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 200 дневных закрытий"
     },
     "ma200w": {
-      "value": 68884.454155,
-      "as_of": "2026-12-30",
+      "value": 68902.877605,
+      "as_of": "2026-12-31",
       "source": "Coin Metrics community API (PriceUSD, CapMVRVCur), 1400 дневных закрытий"
     },
     "ath": {
@@ -33,27 +33,27 @@
     },
     "fear_greed": {
       "value": 19.0,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "alternative.me Crypto Fear & Greed"
     },
     "us10y": {
-      "value": 5.07,
-      "as_of": "2026-12-29",
+      "value": 5.06,
+      "as_of": "2026-12-30",
       "source": "FRED DGS10"
     },
     "real10y": {
-      "value": 2.89,
-      "as_of": "2026-12-29",
+      "value": 2.9,
+      "as_of": "2026-12-30",
       "source": "FRED DFII10"
     },
     "dxy": {
-      "value": 107.047,
+      "value": 107.447,
       "as_of": "2026-12-31",
       "source": "Yahoo Finance DX-Y.NYB"
     },
     "funding_pct": {
-      "value": 0.008144,
-      "as_of": "2026-12-31",
+      "value": 0.002329,
+      "as_of": "2027-01-01",
       "source": "OKX BTC-USDT-SWAP, ставка за 8 ч"
     }
   },
